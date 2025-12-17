@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // constructor function
+        function course(code,title,creditHours){
+            this.code = code;
+            this.title = title;
+            this.creditHours = creditHours;
+        }
+        let course1 = new course(
+        prompt("ENter course1 code"),
+        prompt("Enter course1 title"),
+        parseInt(prompt("Enter course1 credit hours")));
+        let course2 = new course(
+        prompt("ENter course2 code"),
+        prompt("Enter course2 title"),
+        parseInt(prompt("Enter course2 credit hours")));
+        let course3 = new course(
+        prompt("ENter course3 code"),
+        prompt("Enter course3 title"),
+        parseInt(prompt("Enter course3 credit hours")));
+
+        console.log(course1)
+        console.log(course2)
+        console.log(course3)
+        
+    </script>
+</body>
+</html>
